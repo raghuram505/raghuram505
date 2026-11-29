@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Gubbala Raghuram 👋
 
-<!--
-**raghuram505/raghuram505** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 3rd-Year B.Tech Electrical & Electronics Engineering (EEE) Student | Diploma in EEE
+**Embedded Systems • Power & Metering • Industrial Automation**
 
-Here are some ideas to get you started:
+I am an Electrical and Electronics Engineering student with a strong foundation built through both a **Diploma in EEE** and my ongoing **B.Tech in EEE**. I combine practical hardware prototyping and microcontroller programming with real-world industrial field experience in power distribution and manufacturing plants.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏭 Industrial Internships (Certified)
+- **Coromandel International Limited, Kakinada** *(B.Tech Industrial Internship — 2 Months)*
+  - Gained hands-on exposure to large-scale industrial electrical systems, plant power distribution, maintenance workflows, and industrial safety standards. *(Certified)*
+- **APEPDCL (CT Meters Division), Kakinada** *(Diploma Industrial Training — 6 Months)*
+  - Worked on Current Transformer (CT) metering systems, power measurement accuracy, testing procedures, and utility distribution operations. *(Certified)*
+
+---
+
+### 🚀 Engineering Projects
+- **Automatic Headlight Beam Controller** *(B.Tech Mini-Project)*
+  - Designed and built an automated vehicle safety system using **Arduino Uno**, light sensors, and switching relays to automatically dip high-beam headlights for oncoming traffic, reducing driver glare.
+- **Homemade Inverter System** *(Diploma Final-Year Project — Certified)*
+  - Engineered and assembled a working DC-to-AC power inverter from scratch, focusing on switching circuitry, step-up transformer design, and reliable backup power delivery.
+
+---
+
+### 🔧 Technical Skills & Tools
+- **Hardware & Microcontrollers:** Arduino Uno, Sensors, Switching Relays, Inverters, CT Metering Equipment, Breadboard Prototyping
+- **Design & Simulation:** AutoCAD Electrical, Tinkercad, MATLAB / Simulink
+- **Programming:** C, C++, Embedded C, Python
+- **Core EEE Domains:** Power Distribution & Metering, Power Electronics, Control Systems, Industrial Maintenance
+
+---
+
+### 📫 Connect With Me
+- **GitHub:** [github.com/raghuram505](https://github.com/raghuram505)
+- **LinkedIn:** [Add Your LinkedIn Link]
+- **Portfolio Website:** [Add Your Website Link]
