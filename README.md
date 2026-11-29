@@ -24,10 +24,25 @@ I am an Electrical and Electronics Engineering student with a strong foundation 
 ---
 
 ### 🔧 Technical Skills & Tools
-- **Hardware & Microcontrollers:** Arduino Uno, Sensors, Switching Relays, Inverters, CT Metering Equipment, Breadboard Prototyping
-- **Design & Simulation:** AutoCAD Electrical, Tinkercad, MATLAB / Simulink
-- **Programming:** C, C++, Embedded C, Python
+- **Microcontrollers & Embedded Hardware:** Arduino Uno, ESP32, STM32 (Learning), Optocoupler Relays, CT/Voltage Sensors, Breadboard Prototyping
+- **Embedded Protocols & Interfaces:** GPIO, ADC, PWM, UART, I2C, SPI, MQTT (IoT)
+- **Design & Simulation:** KiCad / EasyEDA (PCB Design), AutoCAD Electrical, Tinkercad, Wokwi, MATLAB / Simulink
+- **Programming:** Embedded C, C, C++, Python
 - **Core EEE Domains:** Power Distribution & Metering, Power Electronics, Control Systems, Industrial Maintenance
+
+---
+
+### 📚 Currently Learning & Building
+- **ESP32 & ARM Cortex-M (STM32) Programming:** Developing Wi-Fi-enabled automation and real-time sensor monitoring systems.
+- **PCB Design in KiCad:** Designing schematic layouts and custom PCBs for power electronics and relay control boards.
+- **Upcoming Build — Smart IoT Energy Monitor:** Measuring real-time AC voltage, current, and power factor with cloud telemetry.
+
+---
+
+### 📫 Connect With Me
+- **GitHub:** [github.com/raghuram505](https://github.com/raghuram505)
+- **LinkedIn:** Raghu Ram Gubbala
+
 
 ---
 
