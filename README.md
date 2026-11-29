@@ -33,5 +33,4 @@ I am an Electrical and Electronics Engineering student with a strong foundation 
 
 ### 📫 Connect With Me
 - **GitHub:** [github.com/raghuram505](https://github.com/raghuram505)
-- **LinkedIn:** [Add Your LinkedIn Link]
-- **Portfolio Website:** [Add Your Website Link]
+- **LinkedIn:** [Raghu Ram Gubbala]
